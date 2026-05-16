@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-color: black;
+    display: grid;
+    width: 100vw;
+    height: 100vh;
+    row-gap: 20px;
+    column-gap: 20px;
+    grid-template-rows: auto;
+    grid-template-columns: 300px 300px 300px 300px;
+    justify-content: center;
+}
+.Case{
+    padding: 20px;
+    margin: 20px;
+    gap: 10px;
+    background: rgb(151,83,216);
+    background: linear-gradient(90deg, rgba(151,83,216,1) 0%, rgba(218,173,234,0.9848272072500875) 13%, rgba(201,170,219,1) 29%, rgba(156,117,212,1) 49%, rgba(222,208,234,1) 70%, rgba(170,98,219,1) 100%); 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 2.5rem;
+}

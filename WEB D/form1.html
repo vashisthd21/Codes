@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+</head>
+<body>
+    <form >
+<div>
+    <h2>Novell Services Login</h2>
+
+<table>
+    <tr>
+        <td>
+            <label for="username">Username:   </label>
+        </td>
+        <td> 
+            <input type="text" name="username" id="username">
+        </td>
+    </tr>
+    <tr>
+        <td>
+        <label for="pass">Password:   </label>
+    </td>
+    <td>
+        <input type="password" name="password" id="pass">
+    </td>
+    </tr>
+    <tr>
+    <td>
+        <label for="city">City of<br>Employment:   </label>
+        </td>
+        <td><input type="text" name="city" id="city">
+        </td>
+    </tr>
+</table>
+<br><br>
+<label for="server">Web server:   </label>
+<select name="server" id="server">
+    <option value="default">--choose a server--</option>
+    <option value="human resources">Human Resources</option>
+    <option value="development">Development</option>
+    <option value="accounting">Accounting</option>
+    <option value="sales">Sales</option>
+</select>
+<br><br>
+   <table>
+    <tr>
+       <td>
+        Please specify<br>your role :
+       </td> 
+<td><input type="radio" name="role">
+    Admin<br>
+    <input type="radio" name="role">
+    Manager<br>
+    <input type="radio" name="role">
+    Engineer<br>
+    <input type="radio" name="role">
+    Guest <br></td>
+<br><br>
+    </tr>
+   </table> 
+   <table>
+    <tr>
+       <td>
+        <label for="sign in">Single Sign-on<br>to the following:</label>
+       </td> 
+<td><input type="checkbox" name="mail" id="sign in">
+    Mail<br>
+    <input type="checkbox" name="payroll" id="sign in">
+    Payroll<br>
+    <input type="checkbox" name="self-service" id="sign in">
+    Self-Service<br>
+    </td>
+    </tr>
+   </table>
+   <br><br> 
+<input type="submit" value="Login">
+<input type="submit" value="Reset">
+</div>
+    </form>
+</body>
+</html>

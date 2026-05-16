@@ -1,0 +1,1 @@
+{"name":"Local: B","url":"c:\\Users\\vashi\\Codes\\CodeForces\\900\\B. 01 Game.cpp","tests":[{"id":1770226151598,"input":"3\n01\n1111\n0011\n","output":"DA\nNET\nNET\n"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vashi\\Codes\\CodeForces\\900\\B. 01 Game.cpp","group":"local","local":true}

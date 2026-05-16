@@ -1,0 +1,39 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: white;
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.head{
+    margin-top: 90px;
+    margin-left: 40px;
+    color: black;
+    background-color: rgb(219, 219, 219);
+    padding: 20px 30px;
+    width: 600px;
+}
+#name{
+    background-color: rgb(219, 219, 219);
+    font-size: 60px;
+    font-weight: bold;
+}
+.contact_education{
+    margin: 40px;
+    padding: 50px;
+}
+#heading{
+    font-size: 35px;
+    font-weight: bold;
+}
+a{
+    text-decoration: none;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    font-size: 25px;
+    font-weight: 300;
+    color: black;
+}
+#details{
+    margin-left: 10px;
+    margin-top: 20px;
+}

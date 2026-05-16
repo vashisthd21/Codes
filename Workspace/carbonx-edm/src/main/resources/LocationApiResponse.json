@@ -1,0 +1,102 @@
+{
+	"httpStatus": "OK",
+	"responseData": {
+		"entities": [
+			{
+				"node_mapping_id": "bffa9e28-7f8f-4d52-b3f9-6e8e690e5b9c",
+				"id": "019fbbe3-bd94-48be-91e2-c4d11ba0a73d",
+				"node_code": "Node60",
+				"node": "Node60",
+				"description": "d60",
+				"address_line_1": "ad60",
+				"address_line_2": "adl60",
+				"coordinates": {
+					"x": 45.23,
+					"y": 45.23,
+					"z": "NaN",
+					"m": "NaN",
+					"valid": true
+				},
+				"pincode": 2222,
+				"node_type": {
+					"node_type_id": "938bd980-0937-43ee-a111-e512e0ec42ca",
+					"node_type_code": "ntc60",
+					"node_type_title": "PLANT"
+				},
+				"capacity_manufacturing_UOM": "cmuom60",
+				"manufacturing_capacity": 71.34,
+				"manufacturing_operating_hours_shift": 71.23,
+				"manufacturing_shifts_per_day": 71.23,
+				"manufacturing_shift_day": "msd60",
+				"capacity_warehouse_UOM": "cw60",
+				"capacity_warehouse_unit": 71.23,
+				"warehouse_shift_per_day": 71.23,
+				"warehouse_operating_hours_shift": 71.23,
+				"warehouse_shift_days": "wsd60",
+				"node_lifecycle_Status": true,
+				"node_lifecycle_start_date": "2021-06-07",
+				"node_lifecycle_end_date": "2022-06-08",
+				"node_lifecycle_sunset_date": "2023-06-09",
+				"created_at": "2023-03-01",
+				"created_by": "27c1b0ed-3fbd-4a2d-82fd-6a0c310d8a01",
+				"modified_at": "2023-03-01",
+				"modified_by": "27c1b0ed-3fbd-4a2d-82fd-6a0c310d8a01",
+				"locationHierarchyLevel1": "Node60",
+				"locationHierarchyLevel2": "c60",
+				"locationHierarchyLevel3": "s60",
+				"locationHierarchyLevel4": "r60",
+				"activity":""
+			},
+			{
+				"node_mapping_id": "c5b260e3-178f-4081-a82d-7b67cc2c9f98",
+				"id": "05d3266e-9249-40fa-9509-3ab9dd8797f4",
+				"node_code": "Node3",
+				"node": "Node60",
+				"description": "d104",
+				"address_line_1": "ad104",
+				"address_line_2": "adl104",
+				"coordinates": {
+					"x": 45.23,
+					"y": 45.23,
+					"z": "NaN",
+					"m": "NaN",
+					"valid": true
+				},
+				"pincode": 2222,
+				"node_type": {
+					"node_type_id": "a87543c1-34ee-41ea-be7d-c43fb196f4f0",
+					"node_type_code": "ntc104",
+					"node_type_title": "Retail"
+				},
+				"capacity_manufacturing_UOM": "cmuom104",
+				"manufacturing_capacity": 113.34,
+				"manufacturing_operating_hours_shift": 113.23,
+				"manufacturing_shifts_per_day": 113.23,
+				"manufacturing_shift_day": "msd104",
+				"capacity_warehouse_UOM": "cw104",
+				"capacity_warehouse_unit": 113.23,
+				"warehouse_shift_per_day": 113.23,
+				"warehouse_operating_hours_shift": 113.23,
+				"warehouse_shift_days": "wsd104",
+				"node_lifecycle_Status": true,
+				"node_lifecycle_start_date": "2021-06-07",
+				"node_lifecycle_end_date": "2022-06-08",
+				"node_lifecycle_sunset_date": "2023-06-09",
+				"created_at": "2023-03-01",
+				"created_by": "27c1b0ed-3fbd-4a2d-82fd-6a0c310d8a01",
+				"modified_at": "2023-03-01",
+				"modified_by": "27c1b0ed-3fbd-4a2d-82fd-6a0c310d8a01",
+				"locationHierarchyLevel1": "Node104",
+				"locationHierarchyLevel2": "c104",
+				"locationHierarchyLevel3": "s104",
+				"locationHierarchyLevel4": "r104",
+				"activity":""
+			}
+		],
+		"pageIndex": 0,
+		"pageSize": 2147483647,
+		"totalElements": 188,
+		"totalPages": 1
+	},
+	"message": "Successfully received the data"
+}

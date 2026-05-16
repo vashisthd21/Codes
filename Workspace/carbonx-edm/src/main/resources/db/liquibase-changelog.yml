@@ -1,0 +1,5 @@
+databaseChangeLog:
+  - include:
+      file: db/ddl/user.xml
+  - include:
+      file: db/dml/user.xml

@@ -1,0 +1,33 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.container{
+    background-color: mediumaquamarine;
+    width: 100vw;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.card{
+    width: 20%;
+    height: 65%;
+    border-radius: 9px;
+    background-color: white;
+}
+.card img{
+    width: 230px;
+    border: 2px solid black;
+    padding: 15px;
+}
+.card img:hover{
+    background-color: grey;
+    
+}
+.card p{
+    color: rgb(247, 24, 154);
+    margin-top: 10px;
+    font-size: 1.15rem;
+    font-weight: bold;
+}

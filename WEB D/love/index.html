@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY LOVE</title>
+    <link rel="shortcut icon" href="logo.jpeg" type="image/x-icon">
+    <style>
+        
+        @property --rotate {
+            syntax: "<angle>";
+                initial-value: 132deg;
+                inherits: false;
+        }
+        :root{
+            --card-height: 65vh;
+            --card-width: calc(var(--card-height)/1.5);
+        }
+        body{
+            
+            min-height: 100vh;
+            background: #212534;
+            display: flex;
+            align-items: center;
+            flex-direction: column;
+            padding-top: 2rem;
+            padding-bottom: 2rem;
+            box-sizing: border-box;
+            
+            box-shadow: 3px 3px 0px rgb(200, 56, 87);
+        }
+        .card{
+            width: var(--card-width);
+            height: var(--card-height);
+            padding: 3px;
+            position: relative;
+            border-color: crimson;
+            border-radius: 6px;
+            justify-content: center;
+            display: flex;
+            font-size: 1.5em;
+            color: rgba(202, 35, 113, 0);
+            cursor: pointer;
+            font-family: cursive;
+            box-shadow: 3px -3px 0px rgb(200, 56, 87);
+            box-shadow: -3px 3px 0px rrgb(29, 228, 22);
+            transition: all 0.3s ease-in-out;
+            
+            
+        }
+        .card:hover{
+            color: rgb(88 199 250 / 100%);
+            transition: color 1s;
+        }
+        .card:hover::before,
+        .card:hover::after{
+            animation: none;
+            opacity: 0;
+        }
+        .card::before{
+            content: " ";
+            width: 104%;
+            height: 102%;
+            border-radius: 8px;
+            background-image: linear-gradient(var(--rotate),#7acff1b5);
+            position: absolute;
+            z-index: -1;
+            top: -1%;
+            left: -2%;
+            animation: spin 2.5s linear infinite;
+            
+        }
+        .card::after{
+            
+            position: absolute;
+            content: " ";
+            top: calc(var(--card-height) / 6);
+            left: 0;
+            right: 0;
+            z-index: -1;
+            height: 100%;
+            width: 100%;
+            margin: 0 auto;
+            transform: scale(0.8);
+            filter: blur(calc(var(--card-height) / 6));
+            background-image: linear-gradient(var(--rotate),#5ddc);
+            opacity: 1;
+            transition: opacity .5s;
+            animation: spin 2.55 linear infinite;
+        }
+        @keyframes spin {
+            0%{
+                --rotate: 0deg;
+            }
+            100%{
+                --rotate: 360deg;
+            }
+        }
+        @keyframes text {
+            form{
+                top: 0;
+                left: 0;
+            }
+            to{
+                top: 1200;
+                right: 0;
+            }
+        }
+        
+        
+         
+            * {
+                box-sizing: border-box;
+                margin: 0;
+                padding: 0;
+              }
+              
+              *:focus {
+                outline: 0;
+              }
+              
+              html {
+                -webkit-tap-highlight-color: rgba(0, 0, 0, 0);
+              }
+              
+              body {
+                  align-items: center;
+                  display: flex;
+                  justify-content: center;
+                  min-height: 100vh;
+                  overflow: hidden;
+              }
+              
+              .card {
+                  height: 400px;
+                  position: relative;
+                  width: 400px;
+              }
+              
+              .card img:nth-child(1) {
+                  height: 100%;
+                  left: 0;
+                  object-fit: cover;
+                  position: absolute;
+                  top: 0;
+                  transform-origin: left;
+                  transition: filter 3s ease,
+                                          opacity 3s ease,
+                                          transform 3s ease;
+                  width: 100%;
+              }
+              
+              .card:hover img:nth-child(1) {
+                  filter: blur(10px);
+                  opacity: 0;
+                  transform: translateX(50px);
+              }
+              
+              .card img:nth-child(2) {
+                  height: 400px;
+                  transform: translateX(400px) scaleX(0);
+                  transform-origin: left;
+                  transition: transform 3s ease;
+                  width: 1200px;
+              }
+              
+              .card:hover img:nth-child(2) {
+                  transform: translateX(-400px) scaleX(1);
+              } 
+              @keyframes love {
+                from{
+                    top: 0;
+                    left: 0;
+                }
+                to{
+                    top: 0;
+                    left: 1200px;
+                }
+              }
+              .box{
+                width: 350px;
+                height: 80px;
+                background-color: deeppink;
+                border: 3px solid skyblue;
+                border-radius: 10px;
+                margin: 10px;
+                position: relative;
+                animation-name: love;
+                animation-duration: 7s;
+                animation-iteration-count: infinite;
+                animation-timing-function: linear;
+
+              }
+              #love{
+                color: firebrick;
+                text-align: justify;
+                font-family: cursive;
+                font-size: 20px;
+              }
+              #message{
+                text-align: right;
+                width: 100vw;
+              }
+              #radhika{
+                margin: 0;
+                padding: 0;
+              }
+              #img{
+                float: left;
+              }
+        </style>
+</head>
+<body>
+    <div id="radhika"><img id="img" src="Radhika.jpeg" alt="" width="60px" height="100px"></div>
+    <div class="box">
+        <p id="love">🥰❤RADHIKA❤🥰 I love You <br>
+            NEVER LEAVE ME ALONE 
+        </p>
+    </div>
+    <div class="card">
+        <p id="message">I Love You <br>
+            I promise to spend the rest of my life comforting you when you’re sad, celebrating with you when you’re happy.</p> 
+     <img src="photo.jpg" alt="Person" title="Person">
+     
+    <audio src="KHAAB - AKHIL.mp3" autoplay></audio>
+         
+
+         </div>
+    
+    
+</body>
+</html>

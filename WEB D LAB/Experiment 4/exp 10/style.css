@@ -1,0 +1,40 @@
+*{
+    box-sizing: border-box;
+    margin:0;
+    padding:0;
+}
+.container{
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    height:90vh;
+    width: 100vw;
+    background-color : aqua;
+}
+
+.cart{
+    display : flex;
+    justify-content: center;
+    align-items: center;
+    height: 50%;
+    width: 50%;
+    background-color : blue;
+}
+
+#button{
+    font-family: cursive;
+    font-size: 20px;
+    width:200px;
+    border-radius:10px;
+    background-color:beige;
+    transition: all 0.1s;
+}
+#button:hover{
+    background-color:hotpink;}
+#result{
+    height: 10vh;
+    width: 100vw;
+    background-color: blue;
+    display: flex;
+    justify-content: center;
+}

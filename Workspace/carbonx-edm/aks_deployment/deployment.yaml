@@ -1,0 +1,64 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: SERVICENAME
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: SERVICENAME
+  minReadySeconds: 5
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxSurge: 1
+      maxUnavailable: 1
+  template:
+    metadata:
+      labels:
+        app: SERVICENAME
+    spec:
+      containers:
+      - name: CONTAINERNAME
+        image: IMAGENAME
+        envFrom:
+        - configMapRef:
+            name: CONFIGMAP
+        resources:
+          requests:
+            memory: '1000Mi'
+            cpu: '10m'
+          limits:
+            memory: '2000Mi'
+        ports:
+        - containerPort: 8080
+#         lifecycle:
+#           postStart:
+#             exec:
+#               command: ["/bin/sh", "-c", "update-ca-certificates"]
+#         volumeMounts:
+#           - mountPath: "/usr/local/share/ca-certificates/"
+#             name: 3scs-tls
+#             readOnly: true
+#       volumes:
+#         - name: 3scs-tls
+#           secret:
+#             secretName: 3scs-tls
+#             items:
+#               - key: tls.crt
+#                 path: 3scs.crt
+      # imagePullSecrets:
+      # - name: docker-registry-creds
+---
+apiVersion: v1
+kind: Service
+metadata:
+  name: SERVICENAME
+spec:
+  ports:
+  - port: 80
+    protocol: TCP
+    targetPort: 8080
+  selector:
+    app: SERVICENAME
+  type: ClusterIP

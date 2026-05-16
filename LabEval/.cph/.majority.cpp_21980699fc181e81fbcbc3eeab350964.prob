@@ -1,0 +1,1 @@
+{"name":"Local: majority","url":"c:\\Users\\vashi\\Codes\\LabEval\\majority.cpp","tests":[{"id":1740997861061,"input":"5\n1 2 5 5 5","output":"5"},{"id":1740998146150,"input":"6\n1 2 3 4 4 5","output":"-1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vashi\\Codes\\LabEval\\majority.cpp","group":"local","local":true}

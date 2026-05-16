@@ -1,0 +1,1 @@
+{"name":"Local: vanyCubes","url":"c:\\Users\\vashi\\Codes\\CPP\\vanyCubes.cpp","tests":[{"id":1743660052956,"input":"1","output":"1"},{"id":1743660068749,"input":"25\n","output":"4"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vashi\\Codes\\CPP\\vanyCubes.cpp","group":"local","local":true}

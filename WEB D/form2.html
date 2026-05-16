@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TICKET </title>
+</head>
+<body>
+   <form>
+    <h2>Travel reservation form</h2>
+    <h3>* denotes mandatory
+        <br><br>
+        <table>
+            <tr>
+                <td><label for="name">Full Name*:</label></td>
+                <td><input type="text" id="name" placeholder="Enter Name"></td>
+            </tr>
+            <tr>
+                <td><label for="email">Email address*:</label></td>
+                <td><input type="text" id="email" placeholder="Email ID"></td>
+            </tr>
+            <tr>
+                <td>Select Tour <br>package*:</td>
+                <td><select name="tour" id="tour">
+                    <option value="default">None</option>
+                    <option value="Goa">Goa</option>
+                    <option value="Kurukshetra">Kurukshetra</option>
+                    <option value="New Delhi">New Delhi</option>
+                    <option value="Maldives">Maldives</option>
+                    <option value="Ladakh">Ladakh</option>
+                    <option value="Shimla">Shimla</option>
+                    <option value="Kerela">Kerela</option>
+                </select></td>
+            </tr>
+            <tr>
+                <td><label for="date">Arrival Date*:</label></td>
+                <td><input type="date" id="date"></td>
+            </tr>
+            <tr>
+                <td><label for="number of person">NO. of persons*:</label></td>
+                <td><input type="number" id="number of person" min="1" max="20"></td>
+            </tr>
+            <tr>
+                <td>What would you<br>want to avail?*</td>
+                <td><input type="checkbox" name="purpose">
+                Boarding<br>
+                <input type="checkbox" name="purpose">
+                Fooding<br>
+                <input type="checkbox" name="purpose">
+                Sight Seeing<br>
+                </td>
+            </tr>
+            <tr>
+                <td><label for="code">Discount <br>Cupon Code:</label></td>
+                <td><input type="text" id="code" placeholder="UNKNOWN TYPE"></td>
+            </tr>
+            <tr>
+                <td>Terms and conditions*:</td>
+                <td><input type="radio" name="tnc">
+                I Agree<br>
+                <input type="radio" name="tnc">
+                I Disagree<br>
+                </td>
+            </tr>
+        </table>
+        <input type="submit" value="Complete Reservation">
+    </h3>
+   </form> 
+</body>
+</html>

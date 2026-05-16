@@ -1,0 +1,1 @@
+{"name":"Local: newYear","url":"c:\\Users\\vashi\\Codes\\CPP\\newYear.cpp","tests":[{"id":1744545893237,"input":"7 1 4\n","output":"6"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vashi\\Codes\\CPP\\newYear.cpp","group":"local","local":true}

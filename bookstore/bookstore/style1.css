@@ -1,0 +1,149 @@
+*{
+    padding:0;
+    margin: 0;
+    font-family:'Segoe UI';
+}
+body{
+    background-image: url(background.jpeg);
+    backdrop-filter:blur(2px);
+}
+a{
+    text-decoration: none;
+}
+.navbar{
+    height: 40px;
+    border-top: 1px solid white;
+    border-bottom:1px solid white;
+    display:flex;
+    justify-content: center;
+    align-items: center;
+    background-color:black;
+}
+.option{
+    color:white;
+    font-weight: bolder;
+    font-size: large;
+    margin-right:20px;
+}
+.option:hover{
+    background-color: white;
+    color:black;
+    border: 2px solid white;
+    height:20px;
+    border-radius:4px;
+}
+.option:active{
+    background-color: white;
+    color:black;
+    border: 2px solid white;
+    height:20px;
+    border-radius:4px;
+}
+.catalog{
+    display:flex;
+    flex-direction: column;
+    position:relative;
+    left:100px;
+    top:80px;
+}
+.bookanddeal{
+    display: inline-block;
+    flex-direction: column;
+    font-weight:500;
+    color:whitesmoke;
+    margin-right:30px;
+    margin-top:30px;
+    transition: cubic-bezier();
+    transition-duration: 1ms;
+    background-color: black;
+}
+.bookanddeal:hover{
+    border:3px solid white;
+}
+#bookdeal{
+    background-image: url(deal.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal1{
+    background-image: url(deal2.jpg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal2{
+    background-image: url(deal3.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal3{
+    background-image: url(deal4.jpg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal4{
+    background-image: url(deal5.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal5{
+    background-image: url(deal6.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal6{
+    background-image: url(deal7.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal7{
+    background-image: url(deal8.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal8{
+    background-image: url(deal9.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal9{
+    background-image: url(deal10.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal10{
+    background-image: url(deal11.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal11{
+    background-image: url(deal12.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal12{
+    background-image: url(deal13.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+#bookdeal13{
+    background-image: url(deal.jpeg);
+    height:200px;
+    width:150px;
+    background-size: cover;
+}
+line{
+    display:flex;
+}

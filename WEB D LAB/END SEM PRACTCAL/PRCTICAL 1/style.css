@@ -1,0 +1,51 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+h1{
+    color: blue;
+    text-shadow: 1.5px 1.5px red;
+}
+.head1{
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 100vh;
+    background-color: aquamarine;
+    align-items: center;
+}
+.card1{
+    display: flex;
+    justify-content: center;
+    width: 50%;
+    height: 70%;
+    background-color: chartreuse;
+    align-items: center;
+    border-radius: 10px;
+    transition: all 0.1s;
+    box-shadow: 10px 10px 5px rgb(241, 6, 104);
+}
+.card1:hover{
+    box-shadow: 10px 10px 5px hotpink;
+    scale: 1.2;
+}
+.para{
+    display: flex;
+    justify-content: center;
+    width: 30%;
+    height: 40%;
+    align-items: center;
+    background-color: beige;
+    border: 5px dotted;
+    border-radius: 20px;
+    transition: all 0.1s;
+    box-shadow: 10px 10px 5px darkblue;
+}
+.para:hover{
+    box-shadow: 10px 10px 5px skyblue;
+    scale: 1.2;
+}
+
+#para1:hover{
+    scale: 2;
+}

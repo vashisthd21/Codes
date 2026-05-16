@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Name Finder (Regex)</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      padding: 20px;
+      background: #f9f9f9;
+    }
+    textarea {
+      width: 100%;
+      padding: 10px;
+      font-size: 16px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      resize: vertical;
+    }
+    h2 {
+      margin-top: 20px;
+      font-size: 20px;
+    }
+    ul {
+      margin-top: 10px;
+      padding-left: 20px;
+    }
+    li {
+      color: green;
+      font-weight: bold;
+    }
+    .no-match {
+      color: gray;
+      font-style: italic;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Name Finder (Regex)</h1>
+  <textarea id="inputText" rows="4" placeholder="Type some text here..."></textarea>
+
+  <h2>Matched Names:</h2>
+  <ul id="result"></ul>
+
+  <script>
+    const names = ["Alice", "Bob", "Charlie", "David", "Eva", "John", "Deepak"];
+    const inputText = document.getElementById("inputText");
+    const result = document.getElementById("result");
+
+    inputText.addEventListener("keyup", () => {
+      const text = inputText.value;
+      result.innerHTML = ""; // clear old results
+
+      // Create a regex from the names list (case-insensitive)
+      const regex = new RegExp(`\\b(${names.join("|")})\\b`, "gi");
+      const matches = text.match(regex);
+
+      if (matches) {
+        // Remove duplicates and preserve original casing from names array
+        const uniqueMatches = [...new Set(matches.map(m => 
+          names.find(n => n.toLowerCase() === m.toLowerCase())
+        ))];
+
+        uniqueMatches.forEach(name => {
+          const li = document.createElement("li");
+          li.textContent = name;
+          result.appendChild(li);
+        });
+      } else {
+        result.innerHTML = `<p class="no-match">No names matched yet...</p>`;
+      }
+    });
+  </script>
+
+</body>
+</html>

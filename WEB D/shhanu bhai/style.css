@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    background-color: azure;
+}
+.head{
+    display: flex;
+    align-items: center;
+    
+    width: 100vw;
+    height: 40px;
+    background-color: blueviolet;
+}
+#profile{
+    margin-left: 20px;
+    background-color: blueviolet;
+}
+#name,#surname{
+    width: 500px;
+    height: 30px;
+}
+.content{
+    margin-left: 20px;
+    margin-top: 20px;
+}
+#text{
+    font-size: 30px;
+}

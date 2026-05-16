@@ -1,0 +1,20 @@
+label{
+    font-family: cursive;
+}
+input{
+    border: 2px black solid;
+    border-radius: 5px;
+    font-size: 15px;
+    margin: 5px;
+    padding: 4px;
+}
+#text{
+    padding: 10px;
+    font-size: 20px;
+    border: 2px black solid;
+    border-radius: 8px;
+}
+#result{
+    font-family: cursive;
+    font-size: 20px;
+}

@@ -1,0 +1,40 @@
+# Node modules
+node_modules/
+
+# Output folders
+output/
+
+# VS Code settings
+.vscode/
+
+# Python cache
+__pycache__/
+
+# Executables
+*.exe
+
+# Log files
+*.log
+
+# Environment files
+.env
+Code Intellij/
+node_modules/
+
+# Java JDK
+java/Oracle_JDK-22/
+
+# binaries
+*.exe
+*.dll
+*.class
+
+java/Oracle_JDK-22/
+java/out/
+
+*.class
+
+
+*.properties
+application.properties
+.env

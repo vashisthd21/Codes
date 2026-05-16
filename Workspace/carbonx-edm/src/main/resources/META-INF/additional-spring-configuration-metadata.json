@@ -1,0 +1,62 @@
+{"properties": [
+  {
+    "name": "azure.storage.account.name",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.account.name'"
+  },
+  {
+    "name": "azure.storage.account.key",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.account.key'"
+  },
+  {
+    "name": "azure.storage.endpoint.suffix",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.endpoint.suffix'"
+  },
+  {
+    "name": "azure.storage.default.endpoint",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.default.endpoint'"
+  },
+  {
+    "name": "azure.storage.default.endpoint",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.default.endpoint'"
+  },
+  {
+    "name": "azure.storage.account.name",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.account.name'"
+  },
+  {
+    "name": "azure.storage.account.key",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.account.key'"
+  },
+  {
+    "name": "azure.storage.account.key",
+    "type": "java.lang.String",
+    "description": "A description for 'azure.storage.account.key'"
+  },
+  {
+    "name": "authentication.allowed",
+    "type": "java.lang.String",
+    "description": "A description for 'authentication.allowed'"
+  },
+  {
+    "name": "api.base.url",
+    "type": "java.lang.String",
+    "description": "A description for 'api.base.url'"
+  },
+  {
+    "name": "carbonx.user.email",
+    "type": "java.lang.String",
+    "description": "A description for 'carbonx.user.email'"
+  },
+  {
+    "name": "carbonx.user.password",
+    "type": "java.lang.String",
+    "description": "A description for 'carbonx.user.password'"
+  }
+]}

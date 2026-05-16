@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Salespeople Salary Range Counter</title>
+<script>
+function countSalespeople() {
+    // Initialize an array to store counts for each salary range
+    var salaryRanges = [0, 0, 0, 0, 0, 0]; // Stores counts for ranges [200-299], [300-399], ..., [700-799]
+
+    // Get the number of salespeople
+    var numSalespeople = parseInt(document.getElementById('numSalespeople').value);
+
+    // Iterate through each salesperson
+    for (var i = 0; i < numSalespeople; i++) {
+        // Get the sales amount for this salesperson
+        var salesAmount = parseInt(document.getElementById('sales') + (i + 1).value);
+
+        // Calculate the salary for this salesperson
+        var salary = 200 + (0.09 * salesAmount);
+
+        // Determine the salary range
+        var salaryRangeIndex = Math.floor((salary - 200) / 100); // Determine which range the salary falls into
+
+        // Increment the count for the corresponding salary range
+        if (salaryRangeIndex >= 0 && salaryRangeIndex < salaryRanges.length) {
+            salaryRanges[salaryRangeIndex]++;
+        }
+    }
+
+    // Display the counts for each salary range
+    for (var j = 0; j < salaryRanges.length; j++) {
+        document.getElementById('range' + j).textContent = salaryRanges[j];
+    }
+}
+</script>
+</head>
+<body>
+<h2>Salespeople Salary Range Counter</h2>
+<form>
+    <label for="numSalespeople">Number of Salespeople:</label>
+    <input type="number" id="numSalespeople" name="numSalespeople" min="1"><br><br>
+
+    <!-- Input fields for sales amounts -->
+    <div id="salesInputs"></div>
+
+    <button type="button" onclick="countSalespeople()">Count Salespeople</button>
+</form>
+
+<!-- Display counts for each salary range -->
+<p>Salary Range Counts:</p>
+<ul>
+    <li>Salary $200-$299: <span id="range0">0</span></li>
+    <li>Salary $300-$399: <span id="range1">0</span></li>
+    <li>Salary $400-$499: <span id="range2">0</span></li>
+    <li>Salary $500-$599: <span id="range3">0</span></li>
+    <li>Salary $600-$699: <span id="range4">0</span></li>
+    <li>Salary $700 and above: <span id="range5">0</span></li>
+</ul>
+</body>
+</html>

@@ -1,0 +1,1 @@
+{"name":"Local: Bit++","url":"c:\\Users\\vashi\\Codes\\CP\\Bit++.cpp","tests":[{"id":1737479588814,"input":"1\nx++","output":"1"},{"id":1737479605432,"input":"2\nx++\n--x","output":"0"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"c:\\Users\\vashi\\Codes\\CP\\Bit++.cpp","group":"local","local":true}

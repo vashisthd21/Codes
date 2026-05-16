@@ -1,0 +1,32 @@
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd">
+
+
+  <changeSet id="070720221430" author="sandeep.kumar">
+    <createTable tableName="user"
+      remarks="A table to contain all users">
+      <column name="user_id" type="int" autoIncrement="true">
+        <constraints nullable="false" unique="true" primaryKey="true"/>
+      </column>
+      <column name="name" type="varchar(255)">
+        <constraints nullable="false" unique="true"/>
+      </column>
+      <column name="education" type="varchar(255)">
+        <constraints nullable="false" unique="true"/>
+      </column>
+      <column name="address" type="varchar(255)">
+        <constraints nullable="false" unique="true"/>
+      </column>
+    </createTable>
+  </changeSet>
+    <changeSet id="070720221445" author="sandeep.kumar">
+    <addColumn tableName="user">
+      <column name="city" type="varchar(255)" autoIncrement="false">
+        <constraints unique="false" primaryKey="false"/>
+      </column>
+    </addColumn>
+  </changeSet>
+</databaseChangeLog>

@@ -1,0 +1,85 @@
+<!-- date validation, theory,xml,regular exp -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width ,initial-scale=1.0">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="out">
+    <h1>REGISTRATION FORM</h1>
+    <div class="in">
+        <form id="form1" name="RegForm" autocomplete="on" onsubmit="return validation()">
+            <p>
+                <label for="name">Name:</label>
+            <br>
+            <input type="text" id="name">
+            <span id="name-error" class="error-message"></span>
+            <br>
+            <br>
+            </p>
+            <p><label for="address">Address:</label>
+                <br>
+                <input type="text" id="address">
+                <span id="address-error" class="error-message"></span>
+                <br><br></p>
+            <p>
+                <label for="email">Email:</label>
+            <br>
+            <input type="email" id="email">
+            <span id="email-error" class="error-message"></span>
+            <br><br>
+            </p>
+            <p><label for="password">Password:</label>
+                <br>
+                <input type="password" id="password">
+                <span id="password-error" class="error-message"></span>
+                <br><br></p>
+            <p>
+                <label for="course">Select your course:</label>
+            <br>
+            <select name="B.Tech" id="course">B.Tech
+                <option value="null">Select your course...</option>
+                <option value="B.Tech">B.Tech</option>
+                <option value="BBA">BBA</option>
+                <option value="BCA">BCA</option>
+                <option value="B.Sc">B.Sc</option>
+            </select>
+            <span id="course-error" class="error-message"></span>
+            <br><br>
+            </p>
+            <p>
+                <label for="clgName">College Name:</label>
+            <br>
+            <textarea name="clgName" id="clgName" cols="40" rows="3"></textarea>
+            <span id="clgname-error" class="error-message"></span>
+            <br><br>
+            </p>
+            <p>
+                <input type="checkbox" id="agree">
+            <label for="agree">I agree to the above information.</label>
+            <span id="agree-error" class="error-message"></span>
+            <br><br>
+            </p>
+            <p>
+                <input
+                    type="submit"
+                    value="Submit"
+                    name="Submit"
+                />
+                <input
+                    type="reset"
+                    value="Reset"
+                    name="Reset"
+                />
+            </p>
+            <!-- <button type="submit" color="blue">Send</button>
+            <button type="submit" color="blue">Reset</button> -->
+    </form>
+    </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>

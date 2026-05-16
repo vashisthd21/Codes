@@ -1,0 +1,9 @@
+version: '3'
+services:
+  ServiceName:
+    image: IMAGENAME
+    container_name: ServiceName
+    env_file: .env
+    restart: always
+    ports:
+      - 8095:8080

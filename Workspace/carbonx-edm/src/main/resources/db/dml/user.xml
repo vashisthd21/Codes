@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<databaseChangeLog
+  xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+         http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-3.1.xsd">
+
+  <changeSet id="070720221431" author="sandeep.kumar">
+    <comment>Inserting Users</comment>
+    <insert tableName="user">
+      <column name="user_id" valueNumeric="4"/>
+      <column name="name" value="book_01_a_01"/>
+      <column name="education" value="asd"/>
+      <column name="address" value="asdf"/>
+    </insert>
+    <insert tableName="user">
+       <column name="user_id" valueNumeric="5"/>
+      <column name="name" value="DoNS"/>
+      <column name="education" value="BCA"/>
+      <column name="address" value="Delhi"/>
+    </insert>
+        <insert tableName="user">
+       <column name="user_id" valueNumeric="6"/>
+      <column name="name" value="ABCD"/>
+      <column name="education" value="MCA"/>
+      <column name="address" value="LUCKNOW"/>
+    </insert>
+  </changeSet>
+  <changeSet id="070720221436" author="sandeep.kumar">
+       <update tableName="user">
+            <column name="name" value="sandeep"/>
+            <where>user_id ='4'</where>
+        </update>
+         <delete tableName="user">
+            <where>user_id ='6'</where>
+        </delete>     
+</changeSet>
+  <changeSet id="070720221450" author="sandeep.kumar">
+       <update tableName="user">
+            <column name="city" value="jhajjar"/>
+            <where>user_id ='4'</where>
+        </update>
+        <update tableName="user">
+            <column name="city" value="lucknow"/>
+            <where>user_id ='5'</where>
+        </update>     
+</changeSet>
+</databaseChangeLog>
